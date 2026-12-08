@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+langchain
+langchain-openai
+langchain-postgres
+langchain-text-splitters
+psycopg[binary]
+pypdf
+python-dotenv
